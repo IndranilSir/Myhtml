@@ -1,0 +1,24 @@
+<html>
+<head>The script</head>
+<body>
+	<script>
+	function calculate()
+	{
+    var a,b,sum,sub,pro,div,rm;
+    a=prompt("1st number");
+    b=prompt("2nd number");
+    sum=eval(a)+eval(b);
+    sub=a-b;
+    pro=a*b;
+    div=a/b;
+    rm=a%b;
+    document.write("The sum="+sum+"<br>");
+    document.write("The difference="+sub+"<br>");
+    document.write("The product="+pro+"<br>");
+    document.write("The quotient="+div+"<br>");
+    document.write("The remaindewr="+rm);
+    }
+</script>
+<br><input type="button" value="click me" onclick="calculate()">
+</body>
+</html>
